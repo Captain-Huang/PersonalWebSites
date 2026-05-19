@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mindloop",
+    "name": "MindLoop",
+    "type": "app",
+    "status": "developing",
+    "summary": "一个用于整理想法、记录循环思考的桌面应用。",
+    "description": "MindLoop 用来收集零散想法、整理思考链路，并把反复出现的问题沉淀成可以继续推进的记录。第一版展示站中先作为桌面应用示例项目。",
+    "tags": ["Flutter", "Windows", "本地应用"],
+    "cover": "",
+    "screenshots": [],
+    "techStack": ["Flutter", "Riverpod", "Drift"],
+    "links": {
+      "demo": "",
+      "download": "",
+      "source": ""
+    },
+    "updatedAt": "2026-05-19"
+  },
+  {
+    "id": "pixel-forge",
+    "name": "Pixel Forge",
+    "type": "game",
+    "status": "playable",
+    "summary": "一个像素风资源采集与合成小游戏原型。",
+    "description": "Pixel Forge 关注轻量操作、短局循环和资源合成反馈，适合展示游戏原型、玩法验证和交互实验。后续可以补充演示视频与试玩入口。",
+    "tags": ["Canvas", "TypeScript", "原型"],
+    "cover": "",
+    "screenshots": [],
+    "techStack": ["React", "Canvas", "TypeScript"],
+    "links": {
+      "demo": "",
+      "download": "",
+      "source": ""
+    },
+    "updatedAt": "2026-05-18"
+  },
+  {
+    "id": "local-toolbox",
+    "name": "Local Toolbox",
+    "type": "tool",
+    "status": "planning",
+    "summary": "面向个人工作流的本地小工具集合。",
+    "description": "Local Toolbox 计划收纳常用文件处理、文本转换和批量整理能力。第一版先作为工具类项目占位，后续逐步替换为真实功能和截图。",
+    "tags": ["Windows", "效率工具", "本地优先"],
+    "cover": "",
+    "screenshots": [],
+    "techStack": ["Node.js", "React", "PowerShell"],
+    "links": {
+      "demo": "",
+      "download": "",
+      "source": ""
+    },
+    "updatedAt": "2026-05-17"
+  }
+]

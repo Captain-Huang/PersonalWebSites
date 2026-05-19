@@ -1,0 +1,10 @@
+.searchBox {
+  width: min(100%, 360px);
+  border-radius: 8px;
+}
+
+@media (max-width: 860px) {
+  .searchBox {
+    width: 100%;
+  }
+}

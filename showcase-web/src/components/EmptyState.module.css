@@ -1,0 +1,29 @@
+.emptyState {
+  display: grid;
+  min-height: 280px;
+  place-items: center;
+  border: 1px dashed var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+}
+
+.emptyState :global(.ant-empty-description) {
+  color: var(--color-text-muted);
+}
+
+.emptyState strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-text);
+  font-size: 18px;
+}
+
+.emptyState p {
+  max-width: 360px;
+  margin: 0;
+}
+
+.icon {
+  color: var(--color-brand);
+  font-size: 46px;
+}

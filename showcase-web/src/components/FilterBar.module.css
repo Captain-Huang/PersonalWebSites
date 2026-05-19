@@ -1,0 +1,32 @@
+.segmented {
+  width: 100%;
+  max-width: 640px;
+  padding: 4px;
+  background: var(--color-surface-muted);
+}
+
+.segmented :global(.ant-segmented-item) {
+  min-height: 36px;
+  border-radius: 6px;
+}
+
+.segmented :global(.ant-segmented-item-label) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+}
+
+@media (max-width: 720px) {
+  .segmented :global(.ant-segmented-group) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .segmented :global(.ant-segmented-item-label) {
+    min-width: 0;
+    white-space: normal;
+  }
+}

@@ -1,0 +1,16 @@
+:root {
+  --color-page: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-text: #172033;
+  --color-text-muted: #667085;
+  --color-border: #dde3ee;
+  --color-brand: #2563eb;
+  --color-brand-soft: #eaf1ff;
+  --color-teal: #0f766e;
+  --color-amber: #b45309;
+  --color-rose: #be123c;
+  --color-slate: #475569;
+  --shadow-soft: 0 18px 44px rgba(15, 23, 42, 0.08);
+  --content-width: 1180px;
+}

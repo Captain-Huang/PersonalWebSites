@@ -1,0 +1,134 @@
+.card {
+  height: 100%;
+  overflow: hidden;
+  border-color: var(--color-border);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.card :global(.ant-card-body) {
+  display: flex;
+  min-height: 280px;
+  flex-direction: column;
+  padding: 18px;
+}
+
+.cover {
+  display: grid;
+  height: 176px;
+  place-items: center;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 112px;
+  min-height: 42px;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.28);
+}
+
+.app {
+  background:
+    linear-gradient(135deg, rgba(37, 99, 235, 0.95), rgba(20, 184, 166, 0.86)),
+    #2563eb;
+}
+
+.game {
+  background:
+    linear-gradient(135deg, rgba(190, 18, 60, 0.94), rgba(245, 158, 11, 0.88)),
+    #be123c;
+}
+
+.tool {
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.94), rgba(71, 85, 105, 0.88)),
+    #0f766e;
+}
+
+.experiment {
+  background:
+    linear-gradient(135deg, rgba(124, 58, 237, 0.92), rgba(14, 165, 233, 0.82)),
+    #7c3aed;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.titleLink {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.titleLink:hover {
+  color: var(--color-brand);
+}
+
+.titleLink h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.summary {
+  display: -webkit-box;
+  overflow: hidden;
+  min-height: 72px;
+  margin: 10px 0 16px;
+  color: var(--color-text-muted);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.tags span {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--color-surface-muted);
+  color: var(--color-slate);
+  font-size: 13px;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--color-text-muted);
+  font-size: 13px;
+}
+
+.footer :global(.ant-btn) {
+  padding-inline: 0;
+}
+
+@media (max-width: 520px) {
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
